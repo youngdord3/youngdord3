@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Thanks for stopping by, connect with Dorde Blagojevic on GitHub or email">
+  <title>Thanks for stopping by, Dorde Blagojevic</title>
+  <defs>
+    <linearGradient id="footerBgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07060d"/>
+      <stop offset="50%" stop-color="#130926"/>
+      <stop offset="100%" stop-color="#1e0d3d"/>
+    </linearGradient>
+
+    <radialGradient id="footerGlowDark" cx="50%" cy="78%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#07060d" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="fWaveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#6d28d9" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#4c1d95" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <linearGradient id="fWaveMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="fWaveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.56"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.56"/>
+    </linearGradient>
+
+    <clipPath id="footerClipDark">
+      <rect x="0.5" y="0.5" width="1199" height="129" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .fwave-1 { animation: fDriftLeft 22s linear infinite; }
+    .fwave-2 { animation: fDriftRight 16s linear infinite; }
+    .fwave-3 { animation: fDriftLeft 12s linear infinite; }
+    @keyframes fDriftLeft {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1200px); }
+    }
+    @keyframes fDriftRight {
+      0% { transform: translateX(-1200px); }
+      100% { transform: translateX(0px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .fwave-1, .fwave-2, .fwave-3 { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#footerClipDark)">
+    <rect width="1200" height="130" fill="url(#footerBgDark)"/>
+    <rect width="1200" height="130" fill="url(#footerGlowDark)"/>
+
+    <!-- Inverted waves along top edge -->
+    <g class="fwave-1">
+      <path d="M 0,-4 L 2400,-4 L 2400,46 C 2250,46 1950,24 1800,24 C 1650,24 1350,46 1200,46 C 1050,46 750,24 600,24 C 450,24 150,46 0,46 Z" fill="url(#fWaveBack)"/>
+    </g>
+
+    <g class="fwave-2">
+      <path d="M -400,-4 L 3200,-4 L 3200,36 C 3050,36 2750,16 2600,16 C 2450,16 2150,36 2000,36 C 1850,36 1550,16 1400,16 C 1250,16 950,36 800,36 C 650,36 350,16 200,16 C 50,16 -250,36 -400,36 Z" fill="url(#fWaveMid)"/>
+    </g>
+
+    <g class="fwave-3">
+      <path d="M -200,-4 L 3400,-4 L 3400,26 C 3250,26 2950,10 2800,10 C 2650,10 2350,26 2200,26 C 2050,26 1750,10 1600,10 C 1450,10 1150,26 1000,26 C 850,26 550,10 400,10 C 250,10 -50,26 -200,26 Z" fill="url(#fWaveFront)"/>
+    </g>
+
+    <text x="600" y="82" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#e2e8f0">
+      <tspan fill="#d8b4fe" font-weight="700">Thanks for stopping by</tspan><tspan fill="#a78bfa">  ·  </tspan><tspan>Feel free to reach out</tspan>
+    </text>
+
+    <text x="600" y="106" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a78bfa">github.com/youngdord3  ·  dordeblagojevic6@gmail.com</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="129" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+</svg>
